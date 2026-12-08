@@ -1,0 +1,16 @@
+# Renders
+/*.mp4
+/*.webm
+/*.gif
+/*.png
+glass-frames-*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
